@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  color: white;
+  background: black;
+}
+
+/* 3D canvas */
+#bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  margin-top: 150px;
+}
+
+.hero h1 {
+  font-size: 50px;
+}
+
+.hero p {
+  color: #00ffcc;
+}
+
+/* Sections */
+section {
+  padding: 60px;
+  max-width: 800px;
+  margin: auto;
+}
+
+h2 {
+  color: #00ffcc;
+}
+
+.card {
+  background: #111;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+.hero h1 {
+  text-shadow: 0 0 10px #00ffcc, 0 0 30px #00ffcc;
+}
+
+.hero p {
+  text-shadow: 0 0 8px #00ffcc;
+}
+
+h2 {
+  text-shadow: 0 0 6px #00ffcc;
+}
